@@ -183,7 +183,8 @@ Este proyecto es parte de un trabajo académico.
 
 ### **Repositorio Remoto**
 - **Plataforma:** GitHub
-- **URL:** [Se actualizará después de crear el repositorio]
+- **URL:** https://github.com/Paracelso22/3D2Y-BLOG-V4
+- **Usuario:** Paracelso22
 
 ### **Aplicación Desplegada**
 - **Plataforma:** [PythonAnywhere / Railway / Heroku]

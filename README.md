@@ -1,29 +1,109 @@
-# My 3D Blog
+# 3D2Y Blog V4
 
-Un proyecto de blog 3D desarrollado con Django siguiendo las mejores prácticas de estructura y organización.
+Un sistema completo de blog desarrollado con Django, que incluye API REST, sistema de comentarios, búsqueda avanzada y panel administrativo.
 
-## Configuración del Entorno
+## 🚀 Inicio Rápido con Scripts Ejecutables (Windows)
 
-### Requisitos Previos
-- Python 3.8 o superior
-- pip (gestor de paquetes de Python)
-
-### Instalación
+### **Instalación Automática**
 
 1. **Clonar el repositorio**
    ```bash
-   git clone https://github.com/Paracelso22/3D2Y_BLOG.git
-   cd 3D2Y_BLOG
+   git clone https://github.com/Paracelso22/3D2Y-BLOG-V4.git
+   cd 3D2Y-BLOG-V4
+   ```
+
+2. **Ejecutar el instalador**
+   ```bash
+   instalar.bat
+   ```
+   Este script automáticamente:
+   - Crea el entorno virtual
+   - Instala todas las dependencias
+   - Ejecuta las migraciones de base de datos
+
+3. **Crear un superusuario (opcional pero recomendado)**
+   ```bash
+   crear_superusuario.bat
+   ```
+
+4. **Cargar datos de ejemplo (opcional)**
+   ```bash
+   cargar_datos_ejemplo.bat
+   ```
+
+5. **Iniciar el servidor**
+   ```bash
+   ejecutar.bat
+   ```
+
+6. **Acceder a la aplicación**
+   - **Blog:** http://127.0.0.1:8000/
+   - **Admin:** http://127.0.0.1:8000/admin/
+   - **API:** http://127.0.0.1:8000/api/
+   - **Swagger:** http://127.0.0.1:8000/api/swagger/
+
+### **Scripts Disponibles**
+
+| Script | Descripción |
+|--------|-------------|
+| `instalar.bat` | Instala el proyecto completo automáticamente |
+| `ejecutar.bat` | Inicia el servidor Django |
+| `crear_superusuario.bat` | Crea un usuario administrador |
+| `cargar_datos_ejemplo.bat` | Carga datos de prueba en la BD |
+| `ejecutar_tests.bat` | Ejecuta la suite de pruebas |
+
+## 📋 Requisitos Previos
+- Python 3.8 o superior
+- pip (gestor de paquetes de Python)
+- Git
+
+## ⚙️ Instalación Manual (Todos los Sistemas Operativos)
+
+### **Windows**
+
+1. **Clonar el repositorio**
+   ```bash
+   git clone https://github.com/Paracelso22/3D2Y-BLOG-V4.git
+   cd 3D2Y-BLOG-V4
    ```
 
 2. **Crear y activar el entorno virtual**
    ```bash
-   # En Windows
    python -m venv venv
    venv\Scripts\activate
-   
-   # En Linux/macOS
-   python -m venv venv
+   ```
+
+3. **Instalar dependencias**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. **Ejecutar migraciones**
+   ```bash
+   python manage.py migrate
+   ```
+
+5. **Crear superusuario**
+   ```bash
+   python manage.py createsuperuser
+   ```
+
+6. **Iniciar el servidor**
+   ```bash
+   python manage.py runserver
+   ```
+
+### **Linux/macOS**
+
+1. **Clonar el repositorio**
+   ```bash
+   git clone https://github.com/Paracelso22/3D2Y-BLOG-V4.git
+   cd 3D2Y-BLOG-V4
+   ```
+
+2. **Crear y activar el entorno virtual**
+   ```bash
+   python3 -m venv venv
    source venv/bin/activate
    ```
 
@@ -32,22 +112,17 @@ Un proyecto de blog 3D desarrollado con Django siguiendo las mejores prácticas 
    pip install -r requirements.txt
    ```
 
-4. **Configurar variables de entorno**
-   ```bash
-   # Copiar el archivo de ejemplo
-   cp env.example .env
-   
-   # Editar las variables según tu entorno
-   # DJANGO_ENVIRONMENT=development
-   # SECRET_KEY=tu_clave_secreta_aqui
-   ```
-
-5. **Ejecutar migraciones**
+4. **Ejecutar migraciones**
    ```bash
    python manage.py migrate
    ```
 
-6. **Iniciar el servidor de desarrollo**
+5. **Crear superusuario**
+   ```bash
+   python manage.py createsuperuser
+   ```
+
+6. **Iniciar el servidor**
    ```bash
    python manage.py runserver
    ```
