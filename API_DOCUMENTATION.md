@@ -488,3 +488,15 @@ Para soporte técnico o preguntas sobre la API, contacta al equipo de desarrollo
 **Versión de la API:** 1.0.0  
 **Última actualización:** Enero 2024
 
+
+
+
+
+
+
+
+
+
+
+
+
