@@ -49,3 +49,6 @@ htmlcov/
 dist/
 build/
 *.egg-info/
+
+# Documentation (local only, not for repository)
+documentacion/
