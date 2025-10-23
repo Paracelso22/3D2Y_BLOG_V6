@@ -1,6 +1,6 @@
-# 3D2Y Blog con Chatbot Inteligente
+# 3D2Y Blog V6 - Con Chatbot Integrado
 
-Un proyecto de blog especializado en impresión 3D desarrollado con Django, que incluye un chatbot inteligente para responder preguntas sobre el proyecto, tecnologías utilizadas y temas de impresión 3D.
+Un proyecto de blog educativo sobre impresión 3D desarrollado con Django, que incluye un chatbot inteligente para responder preguntas básicas sobre el proyecto y la tecnología de impresión 3D.
 
 ## Configuración del Entorno
 
@@ -109,32 +109,27 @@ my_3d_blog/
 - **PostgreSQL**: Base de datos (producción)
 - **Bootstrap 5**: Framework CSS
 - **JavaScript**: Interactividad del frontend
-- **Django REST Framework**: API REST
-- **Pillow**: Manejo de imágenes
-- **Chatbot Inteligente**: Asistente virtual especializado
+- **Chatbot Integrado**: Asistente virtual para consultas sobre el proyecto
 
-## 🤖 Chatbot Inteligente
+## Características del Chatbot
 
-El proyecto incluye un chatbot especializado que puede responder preguntas sobre:
+El proyecto incluye un chatbot inteligente que puede responder preguntas sobre:
 
-- **Tecnologías del proyecto**: Django, Python, SQLite, PostgreSQL, etc.
-- **Funcionalidades**: Sistema de usuarios, posts, comentarios, API REST
-- **Impresión 3D**: Filamentos (PLA, ABS, PETG), calibración, post-procesado
-- **Estructura del proyecto**: Organización de carpetas y archivos
-- **Requerimientos**: Instalación y configuración
-- **API**: Endpoints y documentación
-- **Base de datos**: Modelos y relaciones
+- **Tecnología del proyecto**: Django, Python, SQLite, etc.
+- **Funcionalidades**: Gestión de posts, categorías, comentarios
+- **Impresión 3D**: Conceptos básicos, materiales, filamentos
+- **Requerimientos**: Instalación, configuración, dependencias
+- **API**: Endpoints REST, documentación
 - **Testing**: Pruebas automatizadas
 - **Documentación**: Manuales y guías
 
-### Características del Chatbot
+### Cómo usar el Chatbot
 
-- ✅ Interfaz flotante con burbuja de chat
-- ✅ Diseño responsive y accesible
-- ✅ Respuestas contextuales sobre el proyecto
-- ✅ Especializado en impresión 3D
-- ✅ Animaciones suaves y modernas
-- ✅ Tema oscuro/claro automático
+1. Busca la burbuja azul 💬 en la esquina inferior derecha
+2. Haz clic para abrir el chat
+3. Escribe tu pregunta sobre el proyecto
+4. El bot responderá automáticamente
+5. Cierra el chat cuando termines
 
 ## Estado del Proyecto
 
@@ -146,11 +141,11 @@ El proyecto incluye un chatbot especializado que puede responder preguntas sobre
 - ✅ Dependencias instaladas
 - ✅ Migraciones aplicadas
 - ✅ Repositorio Git configurado
-- ✅ **Chatbot inteligente integrado**
-- ✅ **API REST completa**
-- ✅ **Sistema de autenticación**
-- ✅ **Gestión de posts y comentarios**
-- ✅ **Documentación completa**
+- ✅ **Chatbot integrado con respuestas inteligentes**
+- ✅ **API REST funcional**
+- ✅ **Sistema de autenticación completo**
+- ✅ **Panel de administración**
+- ✅ **Tests automatizados**
 
 ## Próximos Pasos
 
